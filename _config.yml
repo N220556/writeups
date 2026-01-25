@@ -14,9 +14,9 @@ timezone: Asia/Kolkata
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Z3ncrypt3dBu9 # the main title
+title: z3nbu9 # the main title
 
-tagline: writeups # it will display as the subtitle
+tagline: "Finding calm in the code, and bugs in the system" # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Z3ncrypt3dBu9's writeups on various CTF challenges and cybersecurity topics.
@@ -34,7 +34,7 @@ github:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Z3ncrypt3dBu9
+  name: z3nbu9
   email: z3ncrypt3dbu9@gmail.com # change to your email address
   links:
     # The first element serves as the copyright owner's link
